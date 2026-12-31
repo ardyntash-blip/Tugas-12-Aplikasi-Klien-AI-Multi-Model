@@ -36,3 +36,11 @@ Kunci API tidak disimpan di SQLite, tidak diletakkan dalam file konfigurasi proy
 - src/services/ai/providers/: adaptor terpisah untuk tiga provider.
 - src/services/ai/generateReply.ts: konteks percakapan, pemanggilan AI SDK, dan sanitasi error.
 - AUDIT.md: pemetaan ketentuan PDF dan implementasi.
+
+## Image
+<img width="400" height="1600" alt="image" src="https://github.com/user-attachments/assets/21b28876-063a-41b3-aae0-3f201f7640a5" />
+<img width="400" height="1600" alt="image" src="https://github.com/user-attachments/assets/add0fd9d-fbd5-438c-9a6a-6dff8ff74e5e" />
+<img width="400" height="1600" alt="image" src="https://github.com/user-attachments/assets/c1e06f7c-8f97-4b7a-afe4-3f5313bf09fa" />
+<img width="400" height="1600" alt="image" src="https://github.com/user-attachments/assets/12906cc8-3602-4e5b-966d-cb4e41ea969d" />
+<img width="400" height="1600" alt="image" src="https://github.com/user-attachments/assets/19996525-3813-4f62-afe5-0a73d7d05198" />
+
